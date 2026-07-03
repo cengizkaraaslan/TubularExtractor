@@ -89,13 +89,13 @@ public class StreamInfo extends Info {
 
     public static StreamInfo getInfo(final String url) throws IOException, ExtractionException {
         ExtractorLogger.d(TAG, "getInfo({url})", url);
-        return getInfo(url, null);
+        return getInfo(url, null, null);
     }
 
     public static StreamInfo getInfo(@Nonnull final StreamingService service,
                                      final String url) throws IOException, ExtractionException {
         ExtractorLogger.d(TAG, "getInfo({service},{url})", service, url);
-        return getInfo(service, url, null);
+        return getInfo(service, url, null, null);
     }
 
     public static StreamInfo getInfo(
@@ -117,7 +117,7 @@ public class StreamInfo extends Info {
 
     public static StreamInfo getInfo(@Nonnull final StreamExtractor extractor)
             throws ExtractionException, IOException {
-        return getInfo(extractor, null);
+        return getInfo(extractor, null, null);
     }
 
     public static StreamInfo getInfo(
